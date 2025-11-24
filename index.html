@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+
+    <title>School Club Information</title>
+</head>
+<body>
+    <div class="header">
+        <h2>School Club Information</h2>
+    </div>
+    <div class="container">
+        <label>Select a Club:</label>
+        <select id="clubSelect">
+            <option value="Basketball Club">Basketball Club</option>
+            <option value="Science Club">Science Club</option>
+            <option value="Dance Club">Dance Club</option>
+        </select>
+        <button py-click="show_info">Show Club Information</button>
+        <div id="output"></div>
+    </div>
+    
+    <script type="py" src="main.py"></script>
+
+
+</body>
+</html>
